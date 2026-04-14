@@ -1,0 +1,165 @@
+/* main container borderlayout */
+.mainContainer {
+  -fx-background-color: #262421;
+}
+
+/* bar on top with navigation option */
+.navigationBar {
+  -fx-background-color: #312E2B;
+  -fx-padding: 12px 40px;
+}
+
+.navigationBar Label {
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 24px;
+  -fx-font-weight: bold;
+}
+
+.navigationBar Button {
+  -fx-background-color: transparent;
+  -fx-text-fill: #B8B8B8;
+  -fx-font-size: 14px;
+  -fx-cursor: hand;
+}
+
+.navigationBar Button:hover {
+  -fx-text-fill: #FFFFFF;
+}
+
+.login {
+  -fx-background-color: transparent;
+  -fx-text-fill: #81B64C;
+  -fx-font-size: 14px;
+  -fx-cursor: hand;
+}
+
+.signUp {
+  -fx-background-color: #81B64C;
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 14px;
+  -fx-padding: 8px 20px;
+  -fx-background-radius: 5;
+  -fx-cursor: hand;
+}
+
+.signUp:hover { 
+  -fx-background-color: #81D64C;
+}
+
+/* center area with playing main content */
+.centerContainer {
+  -fx-background: #262421;
+  -fx-background-color: #262421;
+}
+
+.centerContainer VBox {
+  -fx-padding: 40px;
+}
+
+.playContainer {
+ -fx-padding: 20px;
+ -fx-background-color: #312E2B;
+ -fx-background-radius: 10; 
+}
+
+.playContainer Label {
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 28px;
+  -fx-font-weight: bold;
+}
+
+.playCard {
+  -fx-background-color: #3C3935;
+  -fx-padding: 25px;
+  -fx-background-radius: 8;
+  -fx-pref-width: 280;
+}
+
+.playCard Button {
+  -fx-background-color: #81B64C;
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 16px;
+  -fx-padding: 10px 30px;
+  -fx-background-radius: 5;
+  -fx-cursor: hand;
+}
+
+.playCard Button:hover {
+  -fx-background-color: #81D64C;
+}
+
+.playCardTitle {
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 20px;
+  -fx-font-weight: bold;
+}
+
+.playCardDescription {
+  -fx-text-fill: #B8B8B8;
+  -fx-font-size: 13px;
+  -fx-wrap-text: true;
+}
+
+.puzzleContainer {
+  -fx-padding: 20px;
+  -fx-background-color: #312E2B;
+  -fx-background-radius: 10;
+}
+
+.puzzleContainer Label {
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 28px;
+  -fx-font-weight: bold;
+}
+
+.puzzleCard {
+  -fx-background-color: #3C3935;
+  -fx-padding: 25px;
+  -fx-background-radius: 8;
+  -fx-pref-width: 400;
+}
+
+.puzzleCardTitle {
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 22px;
+  -fx-font-weight: bold;
+}
+
+.puzzleCardDescription {
+  -fx-text-fill: #B8B8B8;
+  -fx-font-size: 14px;
+}
+
+.puzzleCard Button {
+  -fx-background-color: #CC9933;
+  -fx-text-fill: #FFFFFF;
+  -fx-font-size: 16px;
+  -fx-padding: 10px 30px;
+  -fx-background-radius: 5;
+  -fx-cursor: hand;
+}
+
+.puzzleCard Button:hover {
+  -fx-background-color: #EEBB33;
+}
+
+/* bottom container with basic info */
+.bottomContainer {
+  -fx-background-color: #1A1816;
+  -fx-padding: 30px;
+}
+
+.bottomContainer VBox Label{
+  -fx-text-fill: #B8B8B8;
+  -fx-font-size: 12px;
+  -fx-cursor: hand;
+}
+
+.bottomContainer VBox Label:hover {
+  -fx-text-fill: #FFFFFF;
+}
+
+.bottomContainer Label {
+  -fx-text-fill: #B8B8B8;
+  -fx-font-size: 12px;
+}

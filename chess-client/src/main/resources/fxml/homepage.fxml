@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- text highlighting for helix -->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+
+<!-- text highlighting for helix -->
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1" 
+            prefHeight="900.0" prefWidth="1400.0"
+            stylesheets="@../css/homepage.css"
+            styleClass="mainContainer">
+
+    <!-- Top Navigation Bar -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20" styleClass="navigationBar">
+            <!-- Logo -->
+            <Label text="Chess" />
+            
+            <Region HBox.hgrow="ALWAYS"/>
+            
+            <!-- Navigation Links -->
+            <Button text="Home" />
+            <Button text="Learn" />
+            <Button text="News" />
+            
+            <Region HBox.hgrow="ALWAYS"/>
+            
+            <!-- User Section -->
+            <Button text="Login" styleClass="login"/>
+            <Button text="Sign Up" styleClass="signUp"/>
+        </HBox>
+    </top>
+
+    <!-- Main Content Area -->
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="centerContainer">
+            <VBox spacing="30">
+                
+                <!-- Play Section -->
+                <VBox spacing="15" styleClass="playContainer">
+                    <Label text="Play Chess"/>
+                    
+                    <GridPane hgap="20" vgap="20">
+                        <!-- Quick Play Card -->
+                        <VBox spacing="10" styleClass="playCard"
+                            GridPane.columnIndex="0" GridPane.rowIndex="0">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Play Online" styleClass="playCardTitle"/>
+                            <Label text="Play vs a person of similar skill" styleClass="playCardDescription"/>
+                            <Button text="Play" maxWidth="Infinity"/>
+                        </VBox>
+                        
+                        <!-- Computer Card -->
+                        <VBox spacing="10" styleClass="playCard"
+                            GridPane.columnIndex="1" GridPane.rowIndex="0">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Computer" styleClass="playCardTitle"/>
+                            <Label text="Challenge a bot" styleClass="playCardDescription"/>
+                            <Button text="Play Computer" maxWidth="Infinity"/>
+                        </VBox>
+                        
+                        <!-- Friend Card -->
+                        <VBox spacing="10" styleClass="playCard"
+                            GridPane.columnIndex="2" GridPane.rowIndex="0">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Play a Friend" styleClass="playCardTitle"/>
+                            <Label text="Invite a friend to a game of chess" styleClass="playCardDescription"/>
+                            <Button text="Play Friend" maxWidth="Infinity"/>
+                        </VBox>
+                        
+                        <!-- Tournament Card -->
+                        <VBox spacing="10" styleClass="playCard"
+                            GridPane.columnIndex="3" GridPane.rowIndex="0">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Tournaments" styleClass="playCardTitle"/>
+                            <Label text="Join an arena" styleClass="playCardDescription"/>
+                            <Button text="Tournaments" maxWidth="Infinity"/>
+                        </VBox>
+                    </GridPane>
+                </VBox>
+
+                <!-- Puzzles Section -->
+                <VBox spacing="15" styleClass="puzzleContainer">
+                    <Label text="Puzzles"/>
+                    
+                    <HBox spacing="20">
+                        <VBox spacing="10" styleClass="puzzleCard">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Daily Puzzle" styleClass="puzzleCardTitle"/>
+                            <Label text="Solve our daily updated puzzle" styleClass="puzzleCardDescription"/>
+                            <Button text="Solve Puzzle" maxWidth="Infinity"/>
+                        </VBox>
+                        
+                        <VBox spacing="10" styleClass="puzzleCard">
+                            <Label text="" style="-fx-font-size: 40px;"/>
+                            <Label text="Puzzle Rush" styleClass="puzzleCardTitle"/>
+                            <Label text="Solve as many as you can in 5 minutes" styleClass="puzzleCardDescription"/>
+                            <Button text="Play Rush" maxWidth="Infinity"/>
+                        </VBox>
+                    </HBox>
+                </VBox>
+            </VBox>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="30" styleClass="bottomContainer">
+            <VBox spacing="10">
+                <Label text="About"/>
+                <Label text="Help"/>
+            </VBox>
+            <VBox spacing="10">
+                <Label text="Terms"/>
+                <Label text="Privacy"/>
+            </VBox>
+            <VBox spacing="10">
+                <Label text="Developers"/>
+                <Label text="Jobs"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="Chessssssss"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

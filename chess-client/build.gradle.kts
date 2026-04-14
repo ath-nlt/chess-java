@@ -16,6 +16,7 @@ dependencies {
     implementation("org.openjfx:javafx-controls:$javaFxVersion:$platform")
     implementation("org.openjfx:javafx-graphics:$javaFxVersion:$platform")
     implementation("org.openjfx:javafx-base:$javaFxVersion:$platform")
+    implementation("org.openjfx:javafx-fxml:$javaFxVersion:$platform")
 
     implementation("org.apache.commons:commons-text:1.12.0")
 }
@@ -25,13 +26,9 @@ application {
 }
 
 tasks.named<JavaExec>("run") {
-    val jfxModules = listOf("javafx.controls", "javafx.graphics", "javafx.base")
-
-    val jfxJars = configurations.runtimeClasspath.get()
-        .filter { it.name.contains("javafx") }
-
     jvmArgs(
-        "--module-path", jfxJars.joinToString(File.pathSeparator),
-        "--add-modules", jfxModules.joinToString(",")
+        "--module-path", configurations.runtimeClasspath.get().asPath,
+        "--add-modules", "javafx.controls,javafx.fxml,javafx.graphics,javafx.base",
+        "--enable-native-access=javafx.graphics"
     )
 }
