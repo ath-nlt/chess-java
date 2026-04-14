@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- for syntax highlighting in helix -->
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<!-- for syntax highlighting in helix -->
+
+<!-- Chess Board Canvas -->
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+            styleClass="root" stylesheets="@../css/canvas.css"
+            fx:controller="org.chess.client.controller.CanvasController">
+    <Canvas width="800" height="800" styleClass="chessBoard" fx:id="canvas"/>
+</StackPane>

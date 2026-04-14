@@ -1,0 +1,220 @@
+/* game-styles.css */
+
+/* Root and General Styling */
+.root {
+  -fx-background-color: #312e2b;
+  -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Top Bar */
+.topBar {
+  -fx-background-color: #262421;
+  -fx-border-color: #1a1816;
+  -fx-border-width: 0 0 2 0;
+}
+
+.logoText {
+  -fx-text-fill: #ffffff;
+  -fx-font-weight: bold;
+}
+
+.menuButton {
+  -fx-background-color: transparent;
+  -fx-text-fill: #b8b1a7;
+  -fx-font-size: 13px;
+  -fx-padding: 6 12 6 12;
+  -fx-cursor: hand;
+}
+
+.menuButton:hover {
+  -fx-background-color: #3b3834;
+  -fx-text-fill: #ffffff;
+  -fx-background-radius: 4;
+}
+
+/* Game Container */
+.gameContainer {
+  -fx-background-color: #312e2b;
+}
+
+/* Player Info Cards */
+.playerInfo {
+  -fx-background-color: #262421;
+  -fx-background-radius: 6;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+  -fx-min-height: 50;
+}
+
+.playerName {
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 14px;
+}
+
+.playerRating {
+  -fx-text-fill: #b8b1a7;
+  -fx-font-size: 13px;
+}
+
+.playerClock {
+  -fx-text-fill: #ffffff;
+  -fx-background-color: #3d3d3d;
+  -fx-padding: 5 12 5 12;
+  -fx-background-radius: 4;
+}
+
+/* Game Control Buttons */
+.gameControlButton {
+  -fx-background-color: #3d3d3d;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 13px;
+  -fx-padding: 8 20 8 20;
+  -fx-background-radius: 6;
+  -fx-cursor: hand;
+}
+
+.gameControlButton:hover {
+  -fx-background-color: #4a4a4a;
+}
+
+/* Sidebar */
+.sidebar {
+  -fx-background-color: #262421;
+  -fx-background-radius: 8;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+}
+
+/* Info Section */
+.infoSection {
+  -fx-background-color: #2f2d2a;
+  -fx-background-radius: 6;
+}
+
+.gameTypeLabel {
+  -fx-text-fill: #ffffff;
+}
+
+.gameModeLabel {
+  -fx-text-fill: #b8b1a7;
+  -fx-font-size: 12px;
+}
+
+/* Section Headers */
+.sectionHeader {
+  -fx-text-fill: #b8b1a7;
+  -fx-padding: 0 0 8 0;
+}
+
+/* Moves Section */
+.movesSection {
+  -fx-background-color: #2f2d2a;
+  -fx-background-radius: 6;
+  -fx-padding: 12;
+}
+
+.movesScroll {
+  -fx-background-color: transparent;
+  -fx-background: transparent;
+  -fx-border-color: transparent;
+}
+
+.movesScroll .viewport {
+  -fx-background-color: transparent;
+}
+
+.movesScroll .scroll-bar {
+  -fx-background-color: transparent;
+}
+
+.movesScroll .scroll-bar .thumb {
+  -fx-background-color: #4a4745;
+  -fx-background-radius: 4;
+}
+
+.movesList {
+  -fx-background-color: transparent;
+}
+
+.moveRow {
+  -fx-padding: 4 6 4 6;
+  -fx-background-radius: 4;
+}
+
+.moveRow:hover {
+  -fx-background-color: #3b3834;
+}
+
+.moveNumber {
+  -fx-text-fill: #b8b1a7;
+  -fx-font-size: 12px;
+}
+
+.moveText {
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 13px;
+  -fx-font-family: "Consolas", "Courier New", monospace;
+}
+
+/* Chat Section */
+.chatSection {
+  -fx-background-color: #2f2d2a;
+  -fx-background-radius: 6;
+  -fx-padding: 12;
+}
+
+.chatScroll {
+  -fx-background-color: transparent;
+  -fx-background: transparent;
+  -fx-border-color: transparent;
+}
+
+.chatScroll .viewport {
+  -fx-background-color: transparent;
+}
+
+.chatScroll .scroll-bar {
+  -fx-background-color: transparent;
+}
+
+.chatScroll .scroll-bar .thumb {
+  -fx-background-color: #4a4745;
+  -fx-background-radius: 4;
+}
+
+.chatMessages {
+  -fx-background-color: transparent;
+}
+
+.chatMessage {
+  -fx-text-fill: #d0cdc7;
+  -fx-font-size: 12px;
+  -fx-wrap-text: true;
+}
+
+.chatInput {
+  -fx-background-color: #3d3d3d;
+  -fx-text-fill: #ffffff;
+  -fx-prompt-text-fill: #7a7670;
+  -fx-background-radius: 4;
+  -fx-border-color: transparent;
+  -fx-padding: 6 10 6 10;
+}
+
+.chatInput:focused {
+  -fx-background-color: #4a4a4a;
+  -fx-border-color: #81b64c;
+  -fx-border-width: 1;
+}
+
+.chatSendButton {
+  -fx-background-color: #81b64c;
+  -fx-text-fill: #ffffff;
+  -fx-font-size: 12px;
+  -fx-padding: 6 15 6 15;
+  -fx-background-radius: 4;
+  -fx-cursor: hand;
+  -fx-font-weight: bold;
+}
+
+.chatSendButton:hover {
+  -fx-background-color: #96c862;
+}

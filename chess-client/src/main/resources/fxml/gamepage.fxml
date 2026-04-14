@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+            styleClass="root" stylesheets="@../css/gamepage.css"
+            fx:controller="org.chess.client.controller.GamePageController">
+    
+    <!-- Top Menu Bar -->
+    <top>
+        <HBox styleClass="topBar" spacing="15" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" bottom="10" left="20" right="20"/>
+            </padding>
+            
+            <Label text="Chess" styleClass="logoText">
+                <font>
+                    <Font name="System Bold" size="18"/>
+                </font>
+            </Label>
+            
+            <Region HBox.hgrow="ALWAYS"/>
+            
+            <Button text="Settings" styleClass="menuButton"/>
+        </HBox>
+    </top>
+    
+    <!-- Main Content Area -->
+    <center>
+        <HBox spacing="20" styleClass="gameContainer">
+            <padding>
+                <Insets top="20" bottom="20" left="20" right="20"/>
+            </padding>
+            
+            <!-- Left side - Chess Board -->
+            <Region HBox.hgrow="ALWAYS"/>
+            <VBox spacing="15" alignment="CENTER" HBox.hgrow="NEVER">
+                
+                <!-- Opponent Info -->
+                <HBox styleClass="playerInfo" spacing="10" alignment="CENTER_LEFT">
+                    <padding>
+                        <Insets top="8" bottom="8" left="12" right="12"/>
+                    </padding>
+                    <Label text="Opponent" styleClass="playerName">
+                        <font>
+                            <Font name="System Bold" size="14"/>
+                        </font>
+                    </Label>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="1500" styleClass="playerRating"/>
+                    <Label text="10:00" styleClass="playerClock">
+                        <font>
+                            <Font name="System Bold" size="16"/>
+                        </font>
+                    </Label>
+                </HBox>
+
+                <fx:include source="canvas.fxml" />
+                
+                <!-- My Info -->
+                <HBox styleClass="playerInfo" spacing="10" alignment="CENTER_LEFT">
+                    <padding>
+                        <Insets top="8" bottom="8" left="12" right="12"/>
+                    </padding>
+                    <Label text="Me" styleClass="playerName">
+                        <font>
+                            <Font name="System Bold" size="14"/>
+                        </font>
+                    </Label>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="1500" styleClass="playerRating"/>
+                    <Label text="10:00" styleClass="playerClock">
+                        <font>
+                            <Font name="System Bold" size="16"/>
+                        </font>
+                    </Label>
+                </HBox>
+                
+                <!-- Game Controls -->
+                <HBox spacing="10" alignment="CENTER">
+                    <Button text="Resign" styleClass="gameControlButton"/>
+                    <Button text="Draw" styleClass="gameControlButton"/>
+                    <Button text="Takeback" styleClass="gameControlButton"/>
+                </HBox>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+            
+            <!-- Right Sidebar - Game Info -->
+            <VBox spacing="15" styleClass="sidebar" prefWidth="300" minWidth="300" HBox.hgrow="ALWAYS">
+                <padding>
+                    <Insets top="15" bottom="15" left="15" right="15"/>
+                </padding>
+                
+                <!-- Game Type Info -->
+                <VBox styleClass="infoSection" spacing="8">
+                    <padding>
+                        <Insets top="12" bottom="12" left="12" right="12"/>
+                    </padding>
+                    <Label text="Rapid • 10+0" styleClass="gameTypeLabel">
+                        <font>
+                            <Font name="System Bold" size="14"/>
+                        </font>
+                    </Label>
+                    <Label text="Casual Game" styleClass="gameModeLabel"/>
+                </VBox>
+                
+                <!-- Moves List -->
+                <VBox styleClass="movesSection" VBox.vgrow="ALWAYS">
+                    <Label text="Moves" styleClass="sectionHeader">
+                        <font>
+                            <Font name="System Bold" size="13"/>
+                        </font>
+                    </Label>
+                    
+                    <ScrollPane fitToWidth="true" styleClass="movesScroll" VBox.vgrow="ALWAYS">
+                        <VBox styleClass="movesList" spacing="2">
+                            <padding>
+                                <Insets top="8" bottom="8" left="8" right="8"/>
+                            </padding>
+                            
+                            <!-- Sample moves - will be populated dynamically -->
+                            <HBox styleClass="moveRow" spacing="10">
+                                <Label text="1." styleClass="moveNumber" minWidth="25"/>
+                                <Label text="e4" styleClass="moveText" minWidth="50"/>
+                                <Label text="e5" styleClass="moveText" minWidth="50"/>
+                            </HBox>
+                            <HBox styleClass="move-row" spacing="10">
+                                <Label text="2." styleClass="moveNumber" minWidth="25"/>
+                                <Label text="Nf3" styleClass="moveText" minWidth="50"/>
+                                <Label text="Nc6" styleClass="moveText" minWidth="50"/>
+                            </HBox>
+                            <HBox styleClass="move-row" spacing="10">
+                                <Label text="3." styleClass="moveNumber" minWidth="25"/>
+                                <Label text="Bc4" styleClass="moveText" minWidth="50"/>
+                                <Label text="Nf6" styleClass="moveText" minWidth="50"/>
+                            </HBox>
+                        </VBox>
+                    </ScrollPane>
+                </VBox>
+                
+                <!-- Chat Section -->
+                <VBox styleClass="chatSection" spacing="8" prefHeight="150">
+                    <Label text="Chat" styleClass="sectionHeader">
+                        <font>
+                            <Font name="System Bold" size="13"/>
+                        </font>
+                    </Label>
+                    
+                    <ScrollPane fitToWidth="true" styleClass="chatScroll" VBox.vgrow="ALWAYS">
+                        <VBox styleClass="chatMessages" spacing="5">
+                            <padding>
+                                <Insets top="8" bottom="8" left="8" right="8"/>
+                            </padding>
+                            <Label text="Good luck!" styleClass="chatMessage"/>
+                        </VBox>
+                    </ScrollPane>
+                    
+                    <HBox spacing="5">
+                        <TextField promptText="Type a message..." styleClass="chatInput" HBox.hgrow="ALWAYS"/>
+                        <Button text="Send" styleClass="chatSendButton"/>
+                    </HBox>
+                </VBox>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+        </HBox>
+    </center>
+</BorderPane>

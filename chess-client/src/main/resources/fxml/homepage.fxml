@@ -14,7 +14,8 @@
             xmlns:fx="http://javafx.com/fxml/1" 
             prefHeight="900.0" prefWidth="1400.0"
             stylesheets="@../css/homepage.css"
-            styleClass="mainContainer">
+            styleClass="mainContainer"
+            fx:controller="org.chess.client.controller.HomePageController">
 
     <!-- Top Navigation Bar -->
     <top>
@@ -53,7 +54,7 @@
                             <Label text="" style="-fx-font-size: 40px;"/>
                             <Label text="Play Online" styleClass="playCardTitle"/>
                             <Label text="Play vs a person of similar skill" styleClass="playCardDescription"/>
-                            <Button text="Play" maxWidth="Infinity"/>
+                            <Button text="Play" onAction="#handlePlayButtonClick" maxWidth="Infinity"/>
                         </VBox>
                         
                         <!-- Computer Card -->
