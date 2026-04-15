@@ -1,6 +1,6 @@
 package org.chess.common;
 
-import org.chess.common.Board;
+import org.chess.common.board.Board;
 
 public class Game {
 

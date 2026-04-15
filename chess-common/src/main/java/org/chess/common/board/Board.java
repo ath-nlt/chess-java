@@ -1,7 +1,6 @@
-package org.chess.common;
+package org.chess.common.board;
 
-import java.util.ArrayList;
-import org.chess.common.Position;
+import org.chess.common.board.Square;
 
 import org.chess.common.chesspieces.ChessPiece;
 
@@ -13,6 +12,7 @@ public class Board {
     
   }
 
-  public ChessPiece pieceOnSquare(Position pos) {
+  public ChessPiece pieceOnSquare(Square pos) {
+    return state[pos.row][pos.col];
   }
 }

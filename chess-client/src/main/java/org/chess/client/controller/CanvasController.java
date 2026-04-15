@@ -1,6 +1,7 @@
 package org.chess.client.controller;
 
-// import org.chess.common.Game;
+import org.chess.common.Game;
+import org.chess.common.board.Square;
 import java.util.HashSet;
 import java.util.Set;
 import javafx.fxml.FXML;
@@ -13,7 +14,7 @@ import javafx.scene.shape.StrokeLineCap;
 
 public class CanvasController {
 
-  // Game game;
+  Game game;
   Square squarePress;
   double sh, sw;
   GraphicsContext gc;
@@ -28,7 +29,7 @@ public class CanvasController {
     markedSet = new HashSet<>();
     arrowSet = new HashSet<>();
     gc = canvas.getGraphicsContext2D();
-    // game = new Game();
+    game = new Game();
     drawBoard();
     drawPieces();
     canvas.setOnMousePressed(this::handlePress);
@@ -138,6 +139,7 @@ public class CanvasController {
   private void redraw() {
     drawBoard();
     drawMarking();
+    drawPieces();
     drawArrows();
   }
 
@@ -165,29 +167,6 @@ public class CanvasController {
   private void drawPieces() {
   }
 
-}
-
-class Square {
-
-  int row, col;
-
-  public Square(int row, int col) {
-    this.row = row;
-    this.col = col;
-  }
-
-  @Override
-  public boolean equals(Object o) {
-    if(this == o) return true;
-    if(!(o instanceof Square)) return false;
-    Square s = (Square) o;
-    return s.col == col && s.row == row;
-  }
-
-  @Override
-  public int hashCode() {
-    return 31*row*col;
-  }
 }
 
 class Arrow {

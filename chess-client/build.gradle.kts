@@ -17,7 +17,7 @@ dependencies {
     implementation("org.openjfx:javafx-graphics:$javaFxVersion:$platform")
     implementation("org.openjfx:javafx-base:$javaFxVersion:$platform")
     implementation("org.openjfx:javafx-fxml:$javaFxVersion:$platform")
-    // implementation(project(":chess-common"))
+    implementation(project(":chess-common"))
 
     implementation("org.apache.commons:commons-text:1.12.0")
 }
